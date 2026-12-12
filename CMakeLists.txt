@@ -18,6 +18,7 @@ add_executable(${PROJECT_NAME}
         src/Particles.cpp
         include/ParticleManager.h
         src/ParticleManager.cpp
+        include/Field.h
 
 )
 

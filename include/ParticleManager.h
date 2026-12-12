@@ -16,9 +16,10 @@ private:
 public:
     Particles particles;
 
-    bool make_particle(double x, double y, double charge = 0, double vx = 0, double vy = 0,
-                       bool fixed = false);
+    bool make_particle(double x, double y, double charge = 0, double mass = 1, double vx = 0,
+                       double vy = 0, bool fixed = false);
     bool destroy_particle(std::size_t index);
+    bool update(double dt);
 
     std::string print_particle_info(std::size_t index);
 };

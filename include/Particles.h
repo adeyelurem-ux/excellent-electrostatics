@@ -9,7 +9,7 @@
 #include <vector>
 
 struct Particles {
-    std::vector<double> x, y, charge;
+    std::vector<double> x, y, charge, mass;
     std::vector<double> vx, vy;
     std::vector<bool> fixed, alive;
 };
