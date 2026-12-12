@@ -14,6 +14,10 @@ set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_SOURCE_DIR}/bin)
 
 add_executable(${PROJECT_NAME}
         src/main.cpp
+        include/Particles.h
+        src/Particles.cpp
+        include/ParticleManager.h
+        src/ParticleManager.cpp
 
 )
 
